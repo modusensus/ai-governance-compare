@@ -37,7 +37,7 @@ English · [中文](01-ai-labeling-zh.md)
 
 ### 2.2 The effective dates are almost eleven months apart
 - China: 2025-09-01. — **A**
-- EU: applies from 2026-08-02, with a grace period until **2026-12-02** for machine-readable marking of generative systems already placed on the market before that date. That grace period was introduced when the AI Act was amended by the Digital Omnibus on AI (Regulation (EU) 2026/1744). — **A**
+- EU: applies from 2026-08-02. Generative systems already placed on the market before that date had a grace period until **2026-12-02** to comply with machine-readable marking — a grace period introduced when the AI Act was amended by the Digital Omnibus on AI (Regulation (EU) 2026/1744). **That date has now passed**: every generative system on the EU market is inside the marking duty. — **A**
 - So on digital labelling, **China went first** — which cuts against the common intuition that EU legislation is always ahead. — **C**
 
 ### 2.3 Different centre of gravity

@@ -43,7 +43,7 @@ The EU's first cross-sector AI statute: AI systems are sorted into four risk tie
 | 2025-02-02 | prohibitions and the AI literacy duty |
 | 2025-08-02 | obligations for general-purpose AI (GPAI) models, governance, penalties |
 | 2026-08-02 | transparency obligations in Article 50 |
-| **2026-12-02** | two things on the same day — see below: (a) **new prohibitions** in Article 5(1), points **(ba)** and **(bb)**, and the conditions in Article 5(1a) and (1b), start to apply; (b) end of the grace period for machine-readable marking of generative systems placed on the market before 2026-08-02 |
+| **2026-12-02** | **passed** — two things on the same day, see below: (a) the **new prohibitions** in Article 5(1), points **(ba)** and **(bb)**, and the conditions in Article 5(1a) and (1b), apply from this date; (b) the grace period ended for machine-readable marking of generative systems placed on the market before 2026-08-02 |
 | **2027-12-02** | high-risk systems listed in **Annex III** — deferred from 2026-08-02 |
 | **2028-08-02** | high-risk systems embedded in regulated products (**Annex I**) — deferred from 2027-08-02 |
 
