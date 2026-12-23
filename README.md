@@ -31,6 +31,7 @@
 | What is a platform responsible for?                                | [04 — Platform responsibility](docs/compare/04-platform-responsibility.md)     |
 | Who pays when AI causes harm — and what is still coming?          | [05 — Liability and pending law](docs/compare/05-liability-and-pending-law.md) |
 | Who may use, and must protect, the data and systems underneath AI? | [06 — Data and infrastructure](docs/compare/06-data-and-infrastructure.md)     |
+| Who governs a robot — the machine, the AI inside it, or the developer? | [07 — Embodied AI](docs/compare/07-embodied-ai.md)                          |
 
 Want the whole picture first? Read the [overview](docs/compare/00-overview.md).
 

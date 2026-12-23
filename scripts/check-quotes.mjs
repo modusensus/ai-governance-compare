@@ -37,7 +37,7 @@ const HEADINGS = ["## Source quotes", "## 原文引证"];
 const OFFICIAL_HOSTS = [
   "eur-lex.europa.eu", "data.europa.eu", "ec.europa.eu", "digital-strategy.ec.europa.eu",
   "www.europarl.europa.eu", "www.npc.gov.cn", "flk.npc.gov.cn", "www.gov.cn", "www.cac.gov.cn",
-  "www.moj.gov.cn", "www.news.cn", "www.mofcom.gov.cn", "policy.mofcom.gov.cn", "www.miit.gov.cn",
+  "www.moj.gov.cn", "www.news.cn", "www.mofcom.gov.cn", "policy.mofcom.gov.cn", "www.miit.gov.cn", "www.most.gov.cn",
   "www.mps.gov.cn", "www.samr.gov.cn", "openstd.samr.gov.cn", "std.samr.gov.cn", "www.mee.gov.cn",
   "www.tc260.org.cn",
 ];

@@ -47,10 +47,11 @@ Think of it this way: the EU draws a city master plan and then builds to it; Chi
 8. **AI Liability Directive** — 2022 proposal, **withdrawn** by the Commission in its 2025 Work Programme (adopted 2025-02-11). No AI-specific civil liability instrument is planned; the gap it targeted is now handled by the Product Liability Directive below. — **B**
 9. **New Product Liability Directive (2024/2853)** — brings software and AI into product liability; in force since 2024-12-08, and it binds products placed on the market from **2026-12-09** (the Member State transposition deadline). — **A**
 10. **Cyber Resilience Act (2024/2847) + NIS2 (2022/2555)** — security baselines for digital products and critical infrastructure. — **A**
+11. **Machinery Regulation (2023/1230)** — the EU's route to embodied AI. Applies from **2027-01-14**, repealing Directive 2006/42/EC, and since Regulation (EU) 2026/1744 it sits in **Section B of Annex I to the AI Act**: AI inside a machine is governed through machinery safety, not directly through the AI Act's high-risk chapter. — **A**
 
-> Three layers stack: an AI Act for AI, a GDPR for data, DSA/DMA for platforms.
+> Three layers stack: an AI Act for AI, a GDPR for data, DSA/DMA for platforms. A fourth sits under the robot: machinery safety.
 
-## 3. China's nine main tracks
+## 3. China's ten main tracks
 
 1. **Cybersecurity Law (effective 2017-06-01; amended 2025-10-28, in force 2026-01-01)** — network operations, critical information infrastructure. The amendment adds an AI article (new Article 20) and sharply raises penalties, up to RMB 10 million. — **A**
 2. **Data Security Law (effective 2021-09-01)** — data classification, important data, national security. — **A**
@@ -63,6 +64,8 @@ Think of it this way: the EU draws a city master plan and then builds to it; Chi
    - Also **Measures for Ethical Review of Science and Technology (trial)** (effective 2023-12-01) ⚠ as an ethics backstop. — **C**
    - **AI Law**: repeatedly in the State Council legislative plan; not yet enacted ⚠. — **B**
 9. **Anthropomorphic Interaction Services Measures (Order No. 21, effective 2026-07-15)** — the first rule aimed at AI companions rather than AI content: no induced emotional dependency or manipulation, no virtual relatives or virtual partners for minors, a usage reminder every two hours of continuous use, interaction data the user can copy or delete, and a bar on training on users' sensitive interaction data without separate consent. — **A**
+
+10. **Ethical Guidelines for the Development of Intelligent Robots (MOST, released 2026-11-30)** — the first national text to define embodied intelligence, and the first addressed to robots that act in the physical world: a robot must carry a recognisable identity marker, must stay inside human supervision that can pause or terminate it, and must not optimise for longer use or stronger emotional attachment. **A guideline, not a regulation — no penalty.** — **A**
 
 > Three pillars — Cybersecurity Law, Data Security Law, PIPL — with the AI layer filled in by departmental rules.
 

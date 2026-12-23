@@ -90,6 +90,7 @@ const OFFICIAL_HOSTS = [
   "www.mofcom.gov.cn",
   "policy.mofcom.gov.cn",
   "www.miit.gov.cn",
+  "www.most.gov.cn",
   "www.mps.gov.cn",
   "www.samr.gov.cn",
   "openstd.samr.gov.cn",

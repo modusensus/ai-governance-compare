@@ -97,6 +97,7 @@ In a law card, `evidence` in the front matter grades the card as a whole — A m
 - [x] New Product Liability Directive (2024/2853) → `docs/eu/liability.md`
 - [x] Cyber Resilience Act (2024/2847) and NIS2 (2022/2555) → `docs/eu/cra-nis2.md`
 - [x] AI Liability Directive (2022 proposal) — withdrawn 11 February 2025 → `docs/eu/liability.md`
+- [x] Machinery Regulation (2023/1230, applies 2027-01-14; Annex I Section B of the AI Act since 2026/1744) → `docs/eu/machinery-regulation.md`
 
 ### China
 
@@ -113,6 +114,7 @@ In a law card, `evidence` in the front matter grades the card as a whole — A m
 - [x] Provisions on Promoting and Regulating Cross-Border Data Flows (effective 2024-03-22) → `docs/cn/cross-border-data-flow-provisions.md`
 - [x] Measures for Ethical Review of Science and Technology (trial) (effective 2023-12-01) → `docs/cn/ai-law-and-liability.md`
 - [x] AI Law — comprehensive legislation directed by the State Council 2026 plan (no draft yet) → `docs/cn/ai-law-and-liability.md`
+- [x] Ethical Guidelines for the Development of Intelligent Robots (MOST, released 2026-11-30; a reference guideline, no penalty) → `docs/cn/intelligent-robot-ethics-guideline.md`
 - [x] Regulation on Ensuring Minors' Safe and Healthy Use of the Internet — **consultation draft only**, State Council instrument drafted by the CAC, comments open 2026-09-18 and close 2026-10-17; 25 articles, Article 25 leaves the entry-into-force date blank by design, so the card cites it as a proposal and carries no `effective` date → `docs/cn/minors-safe-network-use-draft.md`
 
 > Before writing a card, secure the official source link first.

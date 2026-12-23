@@ -38,7 +38,7 @@ The AI Act's disclosure clause: in defined situations, providers and deployers m
 | 2024-06-13 | regulation published (Regulation (EU) 2024/1689) |
 | 2026-07-20 | Commission publishes interpretive guidelines on Article 50 |
 | 2026-08-02 | Article 50 transparency obligations start to apply |
-| 2026-12-02 | deadline for machine-readable marking of generative systems already on the market before 2026-08-02 (a grace period introduced when the AI Act was amended by the Digital Omnibus on AI) |
+| **2026-12-02** | **passed** — the grace period ended: generative systems already on the market before 2026-08-02 must now comply with Article 50(2) machine-readable marking (a grace period introduced when the AI Act was amended by the Digital Omnibus on AI) |
 
 ## Penalties
 
